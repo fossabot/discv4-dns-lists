@@ -1,4 +1,6 @@
 # discv4-dns-lists
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fdiscv4-dns-lists.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fdiscv4-dns-lists?ref=badge_shield)
+
 
 This repository contains [EIP-1459][EIP-1459] node lists built by the go-ethereum devp2p
 tool. These lists are published to the ethdisco.net DNS name.
@@ -14,3 +16,7 @@ automatically.
 
 [EIP-1459]: https://eips.ethereum.org/EIPS/eip-1459
 [eth-entry]: https://github.com/ethereum/devp2p/blob/master/enr-entries/eth.md
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fdiscv4-dns-lists.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fdiscv4-dns-lists?ref=badge_large)
